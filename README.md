@@ -52,3 +52,7 @@ here as part of the `compliance-2026-12-31` release package (published 2026-12-3
 performed by the coordinator at publication) with all placeholders replaced by real URLs; the
 project repository `FriedCerebrum/rdp-vpn` stays PRIVATE. This repository and its assets are
 **not legal advice**.
+
+## W4 sidecar source package
+
+W4 Windows sidecar source archive, notices and source offer are published in release [`rdp-sidecar-0.5.0-w4`](https://github.com/FriedCerebrum/rdp-vpn-releases/releases/tag/rdp-sidecar-0.5.0-w4): dpvp-sidecar-0.5.0-w4-src.tar.gz (195,552 B, SHA-256 `83220c413a8ec3af0730e44ac8330244b211f672f47d75066bc2b9a639ba2a34`), `SOURCE_OFFER.md`, `NOTICE`, `THIRD_PARTY_NOTICES.md`, `LICENSE`, `SHA256SUMS`, `RELEASE_SHA256SUMS`, `rdp-manifest.json`. Asset URL template: `https://github.com/FriedCerebrum/rdp-vpn-releases/releases/download/rdp-sidecar-0.5.0-w4/<asset>`.
